@@ -19,7 +19,7 @@
 
 </div>
 
-### 1° Phase: <br/> [Project Proposal](https://github.com/Cowpira/SE-4351/wiki/Proposal)
+### 1° Phase: <br/> [Project Proposal](https://github.com/ishre27/Blind-Vision-/wiki/1º-Phase)
 
 ### 2° Phase: <br/> [Description Here]()
 
