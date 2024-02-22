@@ -1,0 +1,33 @@
+
+<div align="center">
+  
+  # Requirements Engineer Project <br />
+  
+  ### Blind Vision
+
+  <img src="https://github.com/Cowpira/SE-4351/assets/96094774/e4a0ef18-36d3-49ba-a9f2-a7a430656076" width="510" height="370"> 
+
+  <span color=blue><br />
+     <b>Description:</b> The app shall guide and avoid blind people to navigate in indoor places.
+  </span>
+</div>
+
+
+<div align="center">
+
+   ## List of Contents
+
+</div>
+
+### 1° Phase: <br/> [Project Proposal](https://github.com/Cowpira/SE-4351/wiki/Proposal)
+
+### 2° Phase: <br/> [Description Here]()
+
+
+<hr />
+<div align="center">
+   <img src="https://user-images.githubusercontent.com/96094774/235287004-00a03120-60d5-4727-946e-7fabc7383143.png" width="60" height="62"> <br/>
+    Aditya Sajeev, Celio Kelly, Ismael Retana, Joshua Brown, Rishi Meka, Tommy Wright
+</div>
+
+
