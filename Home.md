@@ -21,7 +21,7 @@
 
 ### 1° Phase: <br/> [Project Proposal](https://github.com/ishre27/Blind-Vision-/wiki/1º-Phase)
 
-### 2° Phase: <br/> [Description Here]()
+### 2° Phase: <br/> [Description Here](https://github.com/ishre27/Blind-Vision-/wiki/2º-Phase)
 
 
 <hr />
