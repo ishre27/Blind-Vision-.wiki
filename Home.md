@@ -5,7 +5,7 @@
   
   ### Blind Vision
 
-  <img src="https://github.com/Cowpira/SE-4351/assets/96094774/e4a0ef18-36d3-49ba-a9f2-a7a430656076" width="510" height="370"> 
+  <img src="https://github.com/ishre27/Blind-Vision-/assets/96094774/d6dc8c7f-7d0c-4063-8efc-2f515e2a344b" width="510" height="370"> 
 
   <span color=blue><br />
      <b>Description:</b> The app shall guide and avoid blind people to navigate in indoor places.
