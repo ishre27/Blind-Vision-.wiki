@@ -25,16 +25,16 @@ Phase one is the preliminary project plan (which is what we are currently workin
  
 | FR#   |                      DESCRIPTION                                                                           | PRIORITY |
 |  ---  |                        ---                                                                                 |  :---:   |
-| FR-1  | Must allow the user to create an account to make posts or comment on posts                                 |    10    |
-| FR-2  | Must allow customer and service employee to log in to the system anytime to post/comment.              |    9     |
-| FR-3  | Must allow customer to make or edit a post to ask a question.                                              |    8     |
-| FR-4  | Must allow the user to comment in any post (not own post) to answer.                                       |    7     |
-| FR-5  | Must allow user or service employee to update/recover password or data to access his/her account.          |    6     |
-| FR-6  | Must allow admin to add/edit/delete new support or admin to manage the system.                             |    2     |
-| FR-7  | Must allow service employee to remove/warn users' posts or comments to control illegal posts or comments.  |    5     |
-| FR-8  | Must allow service employee to suspend user account after 3 warnings of illegal behavior.                  |    3     |
-| FR-9  | Must allow customer and service employee to message each other in case of any user concerns.               |    4     |
-| FR-10 | Must allow customer to see their post history to check previous answers or change post status.             |    1     |
+|  FR1  | Must allow the user to create an account to make posts or comment on posts                                 |    10    |
+|  FR2  | Must allow customer and service employee to log in to the system anytime to post/comment.                  |    9     |
+|  FR3  | Must allow customer to make or edit a post to ask a question.                                              |    8     |
+|  FR4  | Must allow the user to comment in any post (not own post) to answer.                                       |    7     |
+|  FR5  | Must allow user or service employee to update/recover password or data to access his/her account.          |    6     |
+|  FR6  | Must allow admin to add/edit/delete new support or admin to manage the system.                             |    2     |
+|  FR7  | Must allow service employee to remove/warn users' posts or comments to control illegal posts or comments.  |    5     |
+|  FR8  | Must allow service employee to suspend user account after 3 warnings of illegal behavior.                  |    3     |
+|  FR9  | Must allow customer and service employee to message each other in case of any user concerns.               |    4     |
+|  FR10 | Must allow customer to see their post history to check previous answers or change post status.             |    1     |
 
 <br /><br />
 <hr >
