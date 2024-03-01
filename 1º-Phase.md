@@ -36,7 +36,7 @@ Phase one is the preliminary project plan (which is what we are currently workin
 <hr >
 
 
-## List of Formulated Non-Functional (Quality) Requirements
+## List of Formulated Non-Functional Requirements
 
 | NFR# |   NFR DESC.  |         NFR DEFINITION          | OPERATIONALIZATION |
 | ---  |     :---:    |              :---:              |         ---        |
