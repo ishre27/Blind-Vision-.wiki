@@ -43,7 +43,7 @@ Phase one is the preliminary project plan (which is what we are currently workin
 | NFR1 | Scalable GUI | The system runs on smartphones. | The system will operates on Android/ iOS devices. |
 | NFR2 | Security     | The system needs to protect user's data against attacks. | The system will protect private data. |
 | NFR3 | Accessibility| The system must be available and running 24/7. | The system will be an app. So users can access it anytime. |
-| NFR5 | Maintenance  | The system cannot be expensive to maintain.    | The app will have low cost since will have updates for new features. |
+| NFR4 | Maintenance  | The system cannot be expensive to maintain.    | The app will have low cost since will have updates for new features. |
 
 <br /><br />
 <hr >
