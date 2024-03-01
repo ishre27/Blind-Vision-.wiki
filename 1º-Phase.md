@@ -21,7 +21,7 @@ Phase one is the preliminary project plan (which is what we are currently workin
 <br /><br />
 <hr >
 
-## List of Formulated Functional Requirements
+## List of Functional Requirements
  
 |  FR#  |                      DESCRIPTION                           | PRIORITY |
 |  ---  |                        ---                                 |  :---:   |
@@ -36,7 +36,7 @@ Phase one is the preliminary project plan (which is what we are currently workin
 <hr >
 
 
-## List of Formulated Non-Functional Requirements
+## List of Non-Functional Requirements
 
 | NFR# |   NFR DESC.  |         NFR DEFINITION          | OPERATIONALIZATION |
 | ---  |     :---:    |              :---:              |         ---        |
