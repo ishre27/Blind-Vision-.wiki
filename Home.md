@@ -19,9 +19,11 @@
 
 </div>
 
-### 1° Phase: <br/> [Project Proposal](https://github.com/ishre27/Blind-Vision-/wiki/1º-Phase)
+### 1° Phase: <br/> [Project Phase I](https://github.com/ishre27/Blind-Vision-/wiki/1º-Phase)
 
-### 2° Phase: <br/> [Description Here](https://github.com/ishre27/Blind-Vision-/wiki/2º-Phase)
+### 2° Phase: <br/> [Project Phase II](https://github.com/ishre27/Blind-Vision-/wiki/2º-Phase)
+
+### Final Prototype: <br/> [Final Prototype](https://utdallas.app.box.com/s/2scphzh0v7efh4o4zy9it78yxkpk9k5fe)
 
 
 <hr />
