@@ -23,7 +23,7 @@
 
 ### 2° Phase: <br/> [Project Phase II](https://github.com/ishre27/Blind-Vision-/wiki/2º-Phase)
 
-### Final Prototype: <br/> [Final Prototype](https://utdallas.app.box.com/s/2scphzh0v7efh4o4zy9it78yxkpk9k5fe)
+### Final Prototype: <br/> [Final Prototype](https://utdallas.app.box.com/s/2scphzh0v7efh4o4zy9it78yxkpk9k5f)
 
 
 <hr />
